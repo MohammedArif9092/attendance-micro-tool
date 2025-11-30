@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Attendance Calculator — Micro Tool</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Attendance Calculator</h1>
+    <p class="lead">Quickly calculate your current attendance% and how many classes you need to attend (or can miss) to reach your target.</p>
+
+    <section class="card">
+      <label>
+        Total Classes (so far):
+        <input id="total" type="number" min="0" value="100" />
+      </label>
+
+      <label>
+        Attended Classes:
+        <input id="attended" type="number" min="0" value="72" />
+      </label>
+
+      <label>
+        Target Attendance (%):
+        <input id="target" type="number" min="0" max="100" value="75" />
+      </label>
+
+      <div class="actions">
+        <button id="calculate">Calculate</button>
+        <button id="reset" class="secondary">Reset</button>
+      </div>
+
+      <div id="output" class="output" aria-live="polite"></div>
+    </section>
+
+    <footer class="muted">
+      <small>Simple single-purpose tool • No data leaves your browser • Suitable for Week 1 Kiro challenge</small>
+    </footer>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

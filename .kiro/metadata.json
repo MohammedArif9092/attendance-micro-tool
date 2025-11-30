@@ -1,0 +1,13 @@
+{
+  "project": "attendance-micro-tool",
+  "created_with": "Kiro-assisted workflow",
+  "notes": [
+    "Include screenshots of Kiro interactions in the AWS Builder Center blog.",
+    "This folder must be present in the repository for the Kiro Week challenge."
+  ],
+  "prompts_used": [
+    "Generate a simple responsive HTML/CSS layout for a calculator tool.",
+    "Write JavaScript to compute classes needed to reach target attendance percentage.",
+    "Suggest improved UI copy and accessibility hints."
+  ]
+}
